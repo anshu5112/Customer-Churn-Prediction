@@ -2,6 +2,8 @@
 
 **Tech Stack:** Python · Pandas · scikit-learn · Seaborn · Matplotlib · Streamlit
 
+**Live demo:** [customer-churn-prediction.streamlit.app](https://customer-churn-prediction-6ihdzmb9chx5vcpcjqg93k.streamlit.app/)
+
 An end-to-end machine learning project that predicts customer churn on a ~7,000-customer Telco dataset, compares **Logistic Regression** and **Random Forest**, evaluates both with accuracy, precision, recall, F1, ROC-AUC, and confusion matrices, and surfaces the primary churn drivers (**contract type, tenure, and monthly charges**).
 
 ---
